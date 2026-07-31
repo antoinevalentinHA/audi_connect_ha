@@ -1,3 +1,10 @@
+> **Contribution fork.** This fork exists to carry fixes toward upstream
+> ([audiconnect/audi_connect_ha](https://github.com/audiconnect/audi_connect_ha)), not to be installed instead of it.
+> My own Home Assistant installation runs the official release.
+> Original upstream README follows.
+
+---
+
 # Audi Connect Integration for Home Assistant
 
 [![GitHub Activity][commits-shield]][commits]
